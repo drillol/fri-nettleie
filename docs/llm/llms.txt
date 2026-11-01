@@ -1,5 +1,5 @@
 # fri-nettleie — Nettleietariffer for Norge
-> Generert: 2026-10-01T02:50:05 | Gyldige tariffer per: 2026-10-01
+> Generert: 2026-11-01T02:55:31 | Gyldige tariffer per: 2026-11-01
 > Kilde: https://github.com/kraftsystemet/fri-nettleie
 > Lisens: CC-BY-4.0 (navngivelse påkrevd)
 
